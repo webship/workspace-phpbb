@@ -1,0 +1,14 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, its mail caught at https://": ".ddev.site، ويُلتقط بريده على https://",
+  ".ddev.site:8026,": ".ddev.site:8026،",
+  "\"` runs the board's command-line tool (bin/phpbbcli.php) in the container,": "\"` يشغّل أداة سطر الأوامر الخاصة بالمنتدى (bin/phpbbcli.php) في الحاوية،",
+  "` says what the board is and lists its accounts; `--run \"": "` يذكر ما هو المنتدى ويعرض حساباته؛ و`--run \"",
+  "` sets up webship-js with the phpBB step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات phpBB؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-phpbb-project.sh": "`bash cmd-phpbb-project.sh",
+  "`bash cmd-tools-phpbb-cli.sh": "`bash cmd-tools-phpbb-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "with its default style, in a PHP project served by Apache in containers: on DDEV by default, at https://": "بنمطه الافتراضي، في مشروع PHP يخدمه Apache في حاويات: على DDEV افتراضيًا، على https://",
+  "phpBB": "phpBB",
+  "A builder for phpBB boards (a forum from its release package, with optional sample content), and its command-line tool": "منشئ لمنتديات phpBB (منتدى من حزمة إصداره، مع محتوى عينة اختياري)، وأداة سطر الأوامر الخاصة به"
+}
