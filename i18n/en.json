@@ -1,0 +1,12 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, its mail caught at https://",
+  ".ddev.site:8026,",
+  "\"` runs the board's command-line tool (bin/phpbbcli.php) in the container,",
+  "` says what the board is and lists its accounts; `--run \"",
+  "` sets up webship-js with the phpBB step pack; `--run` runs the suite.",
+  "`bash cmd-phpbb-project.sh",
+  "`bash cmd-tools-phpbb-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "with its default style, in a PHP project served by Apache in containers: on DDEV by default, at https://"
+]
