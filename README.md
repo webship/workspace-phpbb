@@ -1,5 +1,9 @@
 # @webship.co/workspace-phpbb
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-phpbb) · [GitHub](https://github.com/webship/workspace-phpbb) · [Issues](https://github.com/webship/workspace-phpbb/issues) · [Releases](https://github.com/webship/workspace-phpbb/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/phpbb) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 phpBB for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that makes a real
 phpBB board (a forum) in containers, from its release package, installed with the board's own command-line
 installer, with its default style, served by Apache, its mail sent to the project's mail catcher; a tool that runs
@@ -16,7 +20,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 containers is a plain verb of the container tool (`config`, `start`, `exec`, `describe`, `launch`), the way the
 workspace's own builders call it.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -25,6 +29,8 @@ bash core/scripts/plugins.sh --activate phpbb --with-needs                      
 bash core/scripts/plugins.sh --install phpbb                                      # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure phpbb                                    # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require phpbb --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is idempotent.
 `--uninstall` removes what it placed; an AI item you edited stays. `--remove phpbb` then takes the package out of
@@ -106,6 +112,19 @@ keeps the shape of the reference and changes only this:
 No public domain, no hosted service and no account anywhere: on DDEV the board answers at `https://<name>.ddev.site`
 through the container tool's router; on Docker Compose and Kubernetes at the address the build prints (see
 [Runtimes](#runtimes)).
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of phpBB (the build makes them with its own tools).
+
+| User | Role in phpBB | What they can do |
+| --- | --- | --- |
+| `administrator` | Founder / Administrators | Everything |
+| `moderator` | Global moderators | Moderates every forum |
+| `member` | Registered users | Posts |
+| `newmember` | Newly registered users | Posts wait for approval |
+
+Roles as phpBB documents them: https://www.phpbb.com/support/docs/en/3.3/ug/adminguide/permissions_roles/
 
 ## The commands
 
